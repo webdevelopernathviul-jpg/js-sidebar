@@ -1,0 +1,92 @@
+/** COMMON CSS STARTS HERE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    font-family: "arial";
+}
+
+.container {
+    width: 1170px;
+    margin: auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+iconify-icon {
+    vertical-align: middle;
+}
+
+/** COMMON CSS ENDS HERE */
+
+
+nav {
+    background-color: gray;
+    padding: 10px 0;
+
+}
+
+nav button {
+    border: none;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+    background-color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+.sidebar {
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0.5);
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.25s ease-in-out;
+}
+
+.sidebar.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.sidebarCnt {
+    background-color: #fff;
+    width: 100%;
+    max-width: 350px;
+    height: 100vh;
+    padding: 124px 20px;
+    position: relative;
+    text-align: center;
+    transform: translateX(-100%);
+    transition: 0.45s ease;
+}
+
+.sidebar.active .sidebarCnt{
+    transform: translateX(0%);
+}
